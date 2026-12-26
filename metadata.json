@@ -1,0 +1,6 @@
+{
+  "name": "AV • АЙГЕРИМ — Сайт-хамелеон",
+  "description": "Коммерческий многостраничный сайт-портфолио веб-специалиста Айгерим: разработка продающих сайтов и Telegram-приложений под ключ с интеграцией Finik QR, MBank и О!Деньги.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
